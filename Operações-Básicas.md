@@ -55,7 +55,7 @@ nome_variavel = int(input()) """exemplo com leitura de um inteiro"""
 ```python
 var_1, var_2 = map(int, input().split()) """exemplo com leitura de dois inteiros"""
 ```
-### Saída de dados comum.
+### Saída de dados simples.
 ```python
 nome = "Fulano"
 idade = 20
