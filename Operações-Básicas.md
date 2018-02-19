@@ -4,17 +4,17 @@ Aqui você encontrará os exercícios resolvidos do tópico de operações bási
 # Links rápidos
 * [Lembretes de Programação](#lembretes-de-programação)
 * [Exercícios](#exercícios)
-  * [Exercício 1](#exercício-1---caçadores)
-  * [Exercício 2](#exercício-2---salário)
-  * [Exercício 3](#exercício-3---loja-de-tintas)
-  * [Exercício 4](#exercício-4---dobro-e-triplo)
-  * [Exercício 5](#exercício-5---trigonometria)
-  * [Exercício 6](#exercício-6---alinhamento)
-  * [Exercício 7](#exercício-7---selecionando-ingredientes)
-  * [Exercício 8](#exercício-8---convertendo-dias-em-semanas)
-  * [Exercício 9](#exercício-9---aumento-salarial)
-  * [Exercício 10](#exercício-10---desenho-com-tartaruga)
-  * [Exercício 11](#exercício-11---peso-dimensional)
+  * [Exercício 1 - Caçadores](#exercício-1---caçadores)
+  * [Exercício 2 - Salário](#exercício-2---salário)
+  * [Exercício 3 - Loja de tintas](#exercício-3---loja-de-tintas)
+  * [Exercício 4 - Dobro e triplo](#exercício-4---dobro-e-triplo)
+  * [Exercício 5 - Trigonometria](#exercício-5---trigonometria)
+  * [Exercício 6 - Alinhamento](#exercício-6---alinhamento)
+  * [Exercício 7 - Selecionando ingredientes](#exercício-7---selecionando-ingredientes)
+  * [Exercício 8 - Convertendo dias em semanas](#exercício-8---convertendo-dias-em-semanas)
+  * [Exercício 9 - Aumento salarial](#exercício-9---aumento-salarial)
+  * [Exercício 10 - Desenho com tartaruga](#exercício-10---desenho-com-tartaruga)
+  * [Exercício 11 - Peso dimensional](#exercício-11---peso-dimensional)
 
 # Lembretes de Programação
 
