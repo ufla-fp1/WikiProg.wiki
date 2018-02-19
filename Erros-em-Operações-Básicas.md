@@ -30,7 +30,7 @@ print("Meu Primeiro Programa")
 
 **Identificação do erro:** *TypeError: unsupported operand type(s) for **operador** : **tipo_dado_1** and **tipo_dado_2***    
 
-**Descrição do erro:** *Esse erro ocorre quando tentamos realizar operações indevidas com os tipos de dados, como por exemplo, subtrair/dividir strings, ou somar/subtrair/dividir uma string em/de um inteiro.*
+**Descrição do erro:** *Esse erro ocorre quando tentamos realizar operações indevidas com os tipos de dado, como por exemplo, subtrair/dividir strings, ou somar/subtrair/dividir uma string em/de um inteiro.*
 
 **Exemplos de códigos que geram o erro:**
 ```python
@@ -65,7 +65,7 @@ print(x / y)
 
 **Identificação do erro:** *TypeError: can't multiply sequence by non-int of type **tipo_dado***
 
-**Descrição do erro:** *Esse erro é muito parecido com o anterior. Ambos são erros de tipo, mas esse erro acontece quando se faz uma multiplicação indevida dos tipos de dado (como por exemplo, multiplicar uma string por outro tipo de dado que não seja inteiro).*
+**Descrição do erro:** *Esse erro é muito parecido com o anterior. Ambos são erros de tipo, mas esse erro acontece quando a multiplicação de alguns tipos de dado por outro tipo de dado não é suportada (por exemplo, multiplicar uma string por outro tipo de dado que não seja inteiro).*
 
 **Exemplo de código que gera o erro:**
 
