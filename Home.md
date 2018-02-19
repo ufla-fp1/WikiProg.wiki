@@ -7,8 +7,8 @@ Para melhor aproveitamento, recomenda-se que ao utilizar a WikiProg, os alunos t
 
 # Conteúdo
 ### Operações Básicas
-* Operações Básicas - Exemplos
-* Erros em Operações Básicas
+* [Operações Básicas - Exemplos](operações-básicas)
+* [Erros em Operações Básicas](erros-em-operações-básicas)
 ### Estruturas Condicionais
 * Estruturas Condicionais - Exemplos
 * Erros em Estruturas Condicionais
