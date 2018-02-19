@@ -65,7 +65,7 @@ print(x / y)
 
 **Identificação do erro:** *TypeError: can't multiply sequence by non-int of type **tipo_dado***
 
-**Descrição do erro:** *Esse erro é muito parecido com o anterior. Ambos são erros de tipo, mas esse erro acontece quando a multiplicação de alguns tipos de dado por outro tipo de dado não é suportada (por exemplo, multiplicar uma string por outro tipo de dado que não seja inteiro).*
+**Descrição do erro:** *Esse erro é muito parecido com o anterior. Ambos são erros de tipo, mas esse erro acontece quando a multiplicação de determinados tipos de dado por outro tipo de dado não é suportada (por exemplo, multiplicar uma string por outro tipo de dado que não seja inteiro).*
 
 **Exemplo de código que gera o erro:**
 
@@ -75,7 +75,7 @@ y = input()
 print(x * y)
 ```
 
-**Como corrigir o erro:** *É preciso procurar no código se não há valores que precisam ser convertidos na hora da operação e/ou se não há erros na leitura das variáveis.*
+**Como corrigir o erro:** *É um erro que será mais visto na disciplina com dados do tipo string. Para corrigir, é preciso procurar no código se não há valores que precisam ser convertidos na hora da multiplicação e/ou se não há erros na leitura das variáveis.*
 
 ```python
 # corrigindo a entrada para que seja possivel realizar a operação
