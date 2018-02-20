@@ -197,7 +197,7 @@ print("sem erro por falta de parenteses")
 print(5 + 3, "sem erro nos argumentos")
 ```
 
-### Erros de lógica ou matemáticos
+### Erros matemáticos
 
 #### Divisão por 0
 
