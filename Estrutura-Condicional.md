@@ -1,4 +1,4 @@
-Aqui você encontrará os exercícios resolvidos do tópico de estruturas condicionais.
+Aqui você encontrará os exercícios resolvidos do tópico de estrutura condicional.
 
 ## Links rápidos
 * Introdução
