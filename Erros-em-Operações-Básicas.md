@@ -1,17 +1,18 @@
 Aqui você encontrará os erros mais comuns no tópico de Operações Básicas.
 
 ## Links rápidos
-* [Aspas ausentes no final de uma string](#aspas-ausentes-ao-final-de-uma-string)
-* [Operações indevidas com o tipo de dado](#operações-indevidas-com-o-tipo-de-dado)
-  * [Exemplo 1](#exemplo-1)
-  * [Exemplo 2](#exemplo-2)
-* [Variável não definida](#variável-não-definida)
-* [Acessando posições inválidas em uma string](#acessando-posições-inválidas-em-uma-string)
-* [Indentação indevida](#indentação-indevida)
-* [Erros de sintaxe](#erros-de-sintaxe)
-* [Erros matemáticos](#erros-matemáticos)
-  * [Divisão por 0](#divisão-por-0)
-  * [Valores indefinidos](#valores-indefinidos)
+* [Erros](#erros)
+  * [Aspas ausentes no final de uma string](#aspas-ausentes-ao-final-de-uma-string)
+  * [Operações indevidas com o tipo de dado](#operações-indevidas-com-o-tipo-de-dado)
+    * [Exemplo 1](#exemplo-1)
+    * [Exemplo 2](#exemplo-2)
+  * [Variável não definida](#variável-não-definida)
+  * [Acessando posições inválidas em uma string](#acessando-posições-inválidas-em-uma-string)
+  * [Indentação indevida](#indentação-indevida)
+  * [Erros de sintaxe](#erros-de-sintaxe)
+  * [Erros matemáticos](#erros-matemáticos)
+    * [Divisão por 0](#divisão-por-0)
+    * [Valores indefinidos](#valores-indefinidos)
 
 ## Erros
 
