@@ -6,3 +6,18 @@
 ### Estruturas Condicionais
 * [Estruturas Condicionais](estruturas-condicionais)
 * [Erros em Estruturas Condicionais](erros-em-estruturas-condicionais)
+### Estruturas de Repetição
+* Estruturas de Repetição
+* Erros em Estruturas de Repetição
+### Modularização
+* Modularização
+* Erros em Modularização
+### Listas
+* Listas
+* Erros em Listas
+### Matrizes
+* Matrizes
+* Erros em Matrizes
+### Dicionários
+* Dicionários
+* Erros em Dicionários
