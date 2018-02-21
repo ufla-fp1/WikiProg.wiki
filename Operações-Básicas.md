@@ -1,6 +1,6 @@
 Aqui você encontrará os exercícios resolvidos do tópico de operações básicas. 
 
-# Links rápidos
+## Links rápidos
 * [Lembretes de Programação](#lembretes-de-programação)
 * [Exercícios](#exercícios)
   * [Exercício 1 - Caçadores](#exercício-1---caçadores)
@@ -15,7 +15,7 @@ Aqui você encontrará os exercícios resolvidos do tópico de operações bási
   * [Exercício 10 - Desenho com tartaruga](#exercício-10---desenho-com-tartaruga)
   * [Exercício 11 - Peso dimensional](#exercício-11---peso-dimensional)
 
-# Lembretes de Programação
+## Lembretes de Programação
 
 ### Operadores Aritméticos
 ```python
@@ -74,7 +74,7 @@ y = 20
 print("x + y = ", end = "")
 print(x + y)
 ```
-# Exercícios
+## Exercícios
 ### Exercício 1 - Caçadores
 
 Um grupo de caçadores resolveu caçar na floresta. No caminho de volta o grupo se deparou com uma alcateia de lobos. Escreva um programa que determine a quantidade de caçadores e a quantidade de lobos envolvidos neste encontro. Para isso, seu programa deve receber como dados de entrada apenas duas informações: a quantidade total de cabeças e a quantidade total de pés de todos os envolvidos no encontro (caçadores + lobos).
