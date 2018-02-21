@@ -1,8 +1,6 @@
-# Introdução
-
 Aqui você encontrará os erros mais comuns no tópico de Operações Básicas.
 
-# Links rápidos
+## Links rápidos
 * [Aspas ausentes no final de uma string](#aspas-ausentes-ao-final-de-uma-string)
 * [Operações indevidas com o tipo de dado](#operações-indevidas-com-o-tipo-de-dado)
   * [Exemplo 1](#exemplo-1)
@@ -15,7 +13,7 @@ Aqui você encontrará os erros mais comuns no tópico de Operações Básicas.
   * [Divisão por 0](#divisão-por-0)
   * [Valores indefinidos](#valores-indefinidos)
 
-# Erros
+## Erros
 
 ### Aspas ausentes no final de uma string
 
