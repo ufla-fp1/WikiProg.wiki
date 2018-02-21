@@ -51,7 +51,7 @@ idade = ano_atual - ano_nascimento
 print ("Esse ano voce completa", idade, "anos")
 ```
 ```python
-# dividindo uma string de um inteiro
+# dividindo uma string por um inteiro
 x = int(input())
 y = input()
 print(x / y)
@@ -93,6 +93,16 @@ x = int(input())
 y = int(input())
 print(x * y)
 ```
+
+Uma outra maneira de corrigir o programa seria da seguinte forma:
+
+```python
+x = input()
+y = int(input())
+print(x * y)
+```
+
+Nesse exemplo, o programa não exibiria o resultado da multiplicação de x (uma string) por y (um inteiro), mas sim exibiria a string x repetida y vezes. Logo, se a string x for a palavra "teste" e o inteiro y for o número 3, a saída do programa seria "testetesteteste".
 
 ### Variável não definida
 
