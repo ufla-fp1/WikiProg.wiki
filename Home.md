@@ -9,12 +9,12 @@ Para melhor aproveitamento, recomenda-se que ao utilizar a WikiProg, os alunos t
 ### Operações Básicas
 * [Operações Básicas - Exemplos](operações-básicas)
 * [Erros em Operações Básicas](erros-em-operações-básicas)
-### Estruturas Condicionais
-* Estruturas Condicionais - Exemplos
-* Erros em Estruturas Condicionais
-### Estruturas de Repetição
-* Estruturas de Repetição - Exemplos
-* Erros em Estruturas de Repetição
+### Estrutura Condicional
+* Estrutura Condicional - Exemplos
+* Erros em Estrutura Condicional
+### Estrutura de Repetição
+* Estrutura de Repetição - Exemplos
+* Erros em Estrutura de Repetição
 ### Listas
 * Listas - Exemplos
 * Erros em Listas
