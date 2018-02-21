@@ -12,9 +12,9 @@ Para melhor aproveitamento, recomenda-se que ao utilizar a WikiProg, os alunos t
 ### Estruturas Condicionais
 * Estruturas Condicionais - Exemplos
 * Erros em Estruturas Condicionais
-### Estrutura de Repetição
-* Estrutura de Repetição - Exemplos
-* Erros em Estrutura de Repetição
+### Estruturas de Repetição
+* Estruturas de Repetição - Exemplos
+* Erros em Estruturas de Repetição
 ### Listas
 * Listas - Exemplos
 * Erros em Listas
