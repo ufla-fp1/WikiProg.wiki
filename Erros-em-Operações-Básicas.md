@@ -173,7 +173,7 @@ print(prod_final)
 ### Erros de sintaxe
 **Identificação do erro:** *SyntaxError: invalid syntax*
 
-**Descrição do erro:** Este erro acontece quando a sintaxe da linguagem não é obedecida ou quando o interpretador não consegue "entender" a linha de código. Pode ocorrer por diversos motivos: excesso/falta de parênteses, erros de digitação, erro nos argumentos.
+**Descrição do erro:** Este erro acontece quando a sintaxe da linguagem não é obedecida ou quando o interpretador não consegue "entender" a linha de código. Pode ocorrer por diversos motivos: excesso/falta de parênteses, erros de digitação, erro nos argumentos, etc.
 
 **Exemplos de códigos que geram o erro:**
 ```python
@@ -185,7 +185,7 @@ print("erro por falta de parenteses"
 ```python
 print(5 + 3 "erro nos argumentos")
 ```
-**Como corrigir o erro:** É necessário procurar no código se não há excesso ou falta de parênteses/erros de digitação/erro nos argumentos na linha que o interpretador acusa o erro. É muito comum também que o erro esteja em linhas anteriores.
+**Como corrigir o erro:** É necessário procurar na linha que o interpretador acusa o erro se não há alguma coisa com a sintaxe inválida, como por exemplo a falta de um parêntese. É muito comum também que o erro esteja em linhas anteriores.
 ```python
 print("sem erro por excesso de parenteses")
 ```
