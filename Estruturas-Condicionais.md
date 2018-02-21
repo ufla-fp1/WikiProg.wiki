@@ -28,7 +28,7 @@ elif (not condicao2):
 elif (condicao3 or condicao4):
     # codigo que será executado caso a condicao1 seja falsa (False)
     # caso a condicao 2 seja verdadeira (não True = False)
-    # e caso a condicao3 e/ou a condicao 4 seja verdadeira (True ou True = True, True ou False = True)
+    # e caso a condicao3 e/ou a condicao 4 seja verdadeira (True ou True/False = True)
 elif (condicao5 and condicao6):
     # codigo que será executado caso a condicao 1 seja falsa (False)
     # caso a condicao 2 seja verdadeira (not True = False)
@@ -38,7 +38,7 @@ else:
     # codigo que será executado caso a condicao 1 seja falsa (False)
     # caso a condicao 2 seja verdadeira (not True = False)
     # caso as condicao3 e 4 sejam falsas (False or False = False)
-    # e caso a condicao3 e/ou a condicao4 seja falsa (True and False = False, False and False = False)
+    # e caso a condicao3 e/ou a condicao4 seja falsa (True/False and False = False)
     # ou seja, todas as avaliações feitas anteriormente devem ser Falsas
 ```
 
