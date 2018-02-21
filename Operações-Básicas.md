@@ -71,7 +71,7 @@ print("Meu nome é %s, tenho %d anos e %f metros de altura" %(nome,idade,altura)
 ```python
 x = 30
 y = 20
-print("x + y = ", end = "")
+print("x + y =", end = " ")
 print(x + y)
 ```
 ## Exercícios
