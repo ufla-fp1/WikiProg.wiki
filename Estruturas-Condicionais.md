@@ -1,6 +1,6 @@
 Aqui você encontrará os exercícios resolvidos do tópico de estruturas condicionais.
 
-# Links rápidos
+## Links rápidos
 * Introdução
 * Lembretes de programação
 * Exercicios
@@ -10,7 +10,7 @@ Aqui você encontrará os exercícios resolvidos do tópico de estruturas condic
   * Exercicio 4 
   * Exercicio 5
 
-# Introduçao
+## Introduçao
 
 Estruturas condicionais são recursos da linguagem de programação que permitem o programador definir diferentes ações que podem ou não ser executadas se determinadas condições forem cumpridas. Na linguagem Python, as estruturas condicionais são definidas pelos comandos **if** *(se)*, **else** *(senão)* e **elif** *(senão se, uma junção do else + if)*, e as condições podem ser escritas utilizando tanto variáveis booleanas *(guardam **True** ou **False** como valor)*, quanto operadores relacionais, aritméticos e lógicos.
 
@@ -53,5 +53,5 @@ else:
 ```
 Nesse exemplo, o programa exibirá tanto a string "grupo 1" quanto a string "grupo 3". Isso acontece pois o **else** só se relaciona com o segundo **if**, que verifica se a idade está entre 18 e 65. Como a idade não está nesse intervalo, o programa não executa o segundo **if** e então o **else** que está logo em seguida é executado.
 
-# Lembretes de programação
+## Lembretes de programação
 
