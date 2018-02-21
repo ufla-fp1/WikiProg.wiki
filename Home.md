@@ -15,15 +15,15 @@ Para melhor aproveitamento, recomenda-se que ao utilizar a WikiProg, os alunos t
 ### Estruturas de Repetição
 * Estruturas de Repetição - Exemplos
 * Erros em Estruturas de Repetição
+### Modularização
+* Modularização - Exemplos
+* Erros em Modularização
 ### Listas
 * Listas - Exemplos
 * Erros em Listas
 ### Matrizes 
 * Matrizes - Exemplos
 * Erros em Matrizes
-### Modularização
-* Modularização - Exemplos
-* Erros em Modularização
 ### Dicionários
 * Dicionários - Exemplos
 * Erros em Dicionários
