@@ -21,25 +21,25 @@ O comando **if** verifica se uma condição é verdadeira, e caso seja, o interp
 Uma estrutura condicional é montada da seguinte forma:
 ```python
 if (condicao1):
-    # codigo que será executado caso a condicao1 seja verdadeira (True)
+    # codigo que será executado se a condicao 1 for verdadeira (True)
 elif (not condicao2):
-    # codigo que será executado caso a condicao1 seja falsa (False)
-    # e caso a condicao2 seja falsa (not False = True)
+    # codigo que será executado se a condicao 1 for falsa (False)
+    # e se a condicao 2 for falsa (not False = True)
 elif (condicao3 or condicao4):
-    # codigo que será executado caso a condicao1 seja falsa (False)
-    # caso a condicao 2 seja verdadeira (não True = False)
-    # e caso a condicao3 e/ou a condicao 4 seja verdadeira (True ou True/False = True)
+    # codigo que será executado se a condicao1 for falsa (False)
+    # se a condicao 2 for verdadeira (não True = False)
+    # e se as condicoes 3 e/ou 4 forem verdadeiras (True/False ou True = True)
 elif (condicao5 and condicao6):
-    # codigo que será executado caso a condicao 1 seja falsa (False)
-    # caso a condicao 2 seja verdadeira (not True = False)
-    # caso as condicao3 e 4 sejam falsas (False or False = False)
-    # e caso ambas condicoes 3 e 4 sejam verdadeiras (True and True = True)
+    # codigo que será executado se a condicao 1 for falsa (False)
+    # se a condicao 2 for verdadeira (not True = False)
+    # se as condicoes 3 e 4 forem falsas (False or False = False)
+    # e se ambas condicoes 3 e 4 forem verdadeiras (True and True = True)
 else:
-    # codigo que será executado caso a condicao 1 seja falsa (False)
-    # caso a condicao 2 seja verdadeira (not True = False)
-    # caso as condicao3 e 4 sejam falsas (False or False = False)
-    # e caso a condicao3 e/ou a condicao4 seja falsa (True/False and False = False)
-    # ou seja, todas as avaliações feitas anteriormente devem ser Falsas
+    # codigo que será executado se a condicao 1 for falsa (False)
+    # se a condicao 2 for verdadeira (not True = False)
+    # se as condicoes 3 e 4 forem falsas (False or False = False)
+    # e se as condicoes 3 e/ou 4 forem falsas (True/False e False = False)
+    # ou seja, todas as avaliações feitas anteriormente devem ser falsas
 ```
 
 Um erro bastante comum é colocar um **if** ao invés de um **elif** em uma estrutura condicional que possui mais de uma condição. Quando essa troca acontece, comportamentos indesejados são observados na execução do programa. Exemplo:
