@@ -1,4 +1,3 @@
-# Introdução
 Aqui você encontrará os exercícios resolvidos do tópico de operações básicas. 
 
 # Links rápidos
