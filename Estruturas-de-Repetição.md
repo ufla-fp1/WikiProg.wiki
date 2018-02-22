@@ -1,0 +1,1 @@
+Aqui você encontrará os exercícios resolvidos do tópico de estruturas de repetição.
