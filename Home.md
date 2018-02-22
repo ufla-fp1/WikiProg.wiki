@@ -10,20 +10,20 @@ Para melhor aproveitamento, recomenda-se que ao utilizar a WikiProg, os alunos t
 * [Operações Básicas - Exemplos](operações-básicas)
 * [Erros em Operações Básicas](erros-em-operações-básicas)
 ### Estruturas Condicionais
-* Estruturas Condicionais - Exemplos
+* [Estruturas Condicionais - Exemplos](estruturas-condicionais)
 * Erros em Estruturas Condicionais
 ### Estruturas de Repetição
-* Estruturas de Repetição - Exemplos
+* [Estruturas de Repetição - Exemplos](estruturas-de-repetição)
 * Erros em Estruturas de Repetição
 ### Modularização
-* Modularização - Exemplos
+* [Modularização - Exemplos](modularização)
 * Erros em Modularização
 ### Listas
-* Listas - Exemplos
+* [Listas - Exemplos](listas)
 * Erros em Listas
 ### Matrizes 
-* Matrizes - Exemplos
+* [Matrizes - Exemplos](matrizes)
 * Erros em Matrizes
 ### Dicionários
-* Dicionários - Exemplos
+* [Dicionários - Exemplos](dicionários)
 * Erros em Dicionários
