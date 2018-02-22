@@ -7,17 +7,17 @@
 * [Estruturas Condicionais](estruturas-condicionais)
 * [Erros em Estruturas Condicionais](erros-em-estruturas-condicionais)
 ### Estruturas de Repetição
-* Estruturas de Repetição
+* (Estruturas de Repetição)[estruturas-de-repetição)
 * Erros em Estruturas de Repetição
 ### Modularização
-* Modularização
+* [Modularização](modularização)
 * Erros em Modularização
 ### Listas
-* Listas
+* [Listas](listas)
 * Erros em Listas
 ### Matrizes
-* Matrizes
+* [Matrizes](matrizes)
 * Erros em Matrizes
 ### Dicionários
-* Dicionários
+* [Dicionários](dicionários)
 * Erros em Dicionários
