@@ -33,4 +33,6 @@ for cont in range ("""quantidade de repetições"""):
    """bloco de código"""
 ```
 
+## Lembretes de programação
+
 ## Exercícios
