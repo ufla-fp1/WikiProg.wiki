@@ -1,14 +1,14 @@
 Aqui você encontrará os exercícios resolvidos do tópico de estrutura condicional.
 
-## Links rápidos
-* Introdução
-* Lembretes de programação
-* Exercicios
-  * Exercicio 1
-  * Exercicio 2
-  * Exercicio 3
-  * Exercicio 4 
-  * Exercicio 5
+## Links Rápidos
+
+* [Introdução](#introdução)
+* [Lembretes de programação](#lembretes-de-programação)
+* [Exercícios](#exercícios)
+  * Exercício 1
+  * Exercício 2
+  * Exercício 3
+  * Exercício 4
 
 ## Introdução
 
