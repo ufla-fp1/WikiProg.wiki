@@ -1,7 +1,8 @@
 Aqui você encontrará os exercícios resolvidos do tópico de operações básicas. 
 
 ## Links rápidos
-* [Lembretes de Programação](#lembretes-de-programação)
+* Introdução
+* [Lembretes de programação](#lembretes-de-programação)
 * [Exercícios](#exercícios)
   * [Exercício 1 - Caçadores](#exercício-1---caçadores)
   * [Exercício 2 - Salário](#exercício-2---salário)
@@ -15,7 +16,9 @@ Aqui você encontrará os exercícios resolvidos do tópico de operações bási
   * [Exercício 10 - Desenho com tartaruga](#exercício-10---desenho-com-tartaruga)
   * [Exercício 11 - Peso dimensional](#exercício-11---peso-dimensional)
 
-## Lembretes de Programação
+## Introdução
+
+## Lembretes de programação
 
 ### Operadores Aritméticos
 ```python
