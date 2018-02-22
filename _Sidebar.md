@@ -7,7 +7,7 @@
 * [Estruturas Condicionais](estruturas-condicionais)
 * [Erros em Estruturas Condicionais](erros-em-estruturas-condicionais)
 ### Estruturas de Repetição
-* (Estruturas de Repetição)[estruturas-de-repetição)
+* [Estruturas de Repetição](estruturas-de-repetição)
 * Erros em Estruturas de Repetição
 ### Modularização
 * [Modularização](modularização)
