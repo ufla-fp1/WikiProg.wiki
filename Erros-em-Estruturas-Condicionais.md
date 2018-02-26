@@ -2,8 +2,7 @@ Aqui você encontrará os erros mais comuns no tópico de Operações Básicas.
 
 ## Links rápidos
 * [Erros](#erros)
-  * Erro 1
-  * Erro 2
+
 
 ## Erros
 ### Falta de ':' no final de um bloco de código
@@ -123,3 +122,17 @@ if (True):
     print("ou utilizando apenas espacos")
 ```
 
+### Leitura de mais/menos valores do que o esperado
+
+**Identificação do erro:** ValueError: too many/not enough values to unpack (expected numero_variaveis)
+
+**Descrição do erro:** Erro que acontece quando se tem mais ou menos valores na entrada do que o esperado (de acordo com o número de variáveis).
+
+**Exemplo de código que gera o erro:**
+```python
+# sao esperados 3 numeros inteiros
+# qualquer outra quantidade de numeros gera o erro
+a, b, c = map(int, input().split())
+```
+
+**Como corrigir o erro:** Reiniciamos a execução e digitamos a quantidade exata de dados esperados. 
