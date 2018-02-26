@@ -11,19 +11,20 @@ Para melhor aproveitamento, recomenda-se que ao utilizar a WikiProg, os alunos t
 * [Erros em Operações Básicas](erros-em-operações-básicas)
 ### Estruturas Condicionais
 * [Estruturas Condicionais - Exemplos](estruturas-condicionais)
-* Erros em Estruturas Condicionais
+* [Erros em Estruturas Condicionais](erros-em-estruturas-condicionais)
 ### Estruturas de Repetição
 * [Estruturas de Repetição - Exemplos](estruturas-de-repetição)
-* Erros em Estruturas de Repetição
+* [Erros em Estruturas de Repetição](erros-em-estruturas-de-repetição)
 ### Modularização
 * [Modularização - Exemplos](modularização)
-* Erros em Modularização
+* [Erros em Modularização](erros-em-modularização)
 ### Listas
 * [Listas - Exemplos](listas)
-* Erros em Listas
+* [Erros em Listas](erros-em-listas)
 ### Matrizes 
 * [Matrizes - Exemplos](matrizes)
-* Erros em Matrizes
+* [Erros em Matrizes](erros-em-matrizes)
 ### Dicionários
 * [Dicionários - Exemplos](dicionários)
-* Erros em Dicionários
+* [Erros em Dicionários](erros-em-dicionários)
+
