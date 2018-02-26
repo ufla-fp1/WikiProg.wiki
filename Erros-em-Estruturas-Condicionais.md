@@ -2,6 +2,13 @@ Aqui você encontrará os erros mais comuns no tópico de Operações Básicas.
 
 ## Links rápidos
 * [Erros](#erros)
+  * [Falta de ':' no final de um bloco de código](#falta-de--no-final-de-um-bloco-de-código)
+  * [Trocando operadores de comparação com de atribuição](#trocando-operadores-de-comparação-com-de-atribuição)
+  * [Erros na indentação](#erros-na-indentação)
+    * [Falta de indentação](#falta-de-indentação)
+    * [Excesso de indentação](#excesso-de-indentação)
+    * [Mistura de tabs e espaços na indentação](#mistura-de-tabs-e-espaços-na-indentação)
+  * [Leitura de mais/menos valores do que o esperado](#leitura-de-maismenos-valores-do-que-o-esperado)
 
 
 ## Erros
