@@ -1,4 +1,4 @@
-Aqui você encontrará os erros mais comuns no tópico de Operações Básicas.
+Aqui você encontrará os erros mais comuns no tópico de Estruturas Condicionais.
 
 ## Links rápidos
 * [Erros](#erros)
