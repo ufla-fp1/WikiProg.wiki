@@ -243,3 +243,66 @@ Faça um programa que exiba de trás para frente todos os números ímpares meno
 Faça um programa que receba N números do usuário, calcule e mostre a média deles. Obs: você deve usar o comando for.
 
 [Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio17.py)
+
+### Exercício 18 - Soma de números naturais 2
+
+Escreva um programa que leia dois valores e que calcule e escreva a soma dos inteiros existentes entre os dois valores lidos (incluindo os valores lidos). Considere que o segundo valor sempre será maior do que o primeiro.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio18.py)
+
+### Exercício 19 - Fatorial
+
+Faça um programa que recebe o valor de um número inteiro e calcule o fatorial desse número.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio19.py)
+
+### Exercício 20 - Cálculo de E
+
+Escreva um programa que leia um número inteiro positivo N e que calcule o valor de E.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio20.py)
+
+### Exercício 21 - Soma de números naturais 3
+
+Escreva um programa para somar todos os números digitados pelo usuário, até que seja digitado o número 0.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio21.py)
+
+### Exercício 22 - Tabela de funções
+
+Escreva um programa que recebe um número n e, para cada um dos valores i de 1 a n, mostra i² , log(i) e sin(i).
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio22.py)
+
+### Exercício 23 - Jogo da adivinhação 2
+
+Escreva um programa em que o usuário deve adivinhar um número entre 1 e 1000 "pensado" pelo computador. O usuário terá infinitas chances para acertar. Caso o usuário erre o número, o programa deverá dar uma dica exibindo se o usuário deverá tentar um número maior ou menor. Utilize a função randint da biblioteca random para definir o número.
+
+Exemplo:
+```python
+from random import randint
+
+# um número aleatório entre 1 e 10
+x = randint(1, 10) 
+```
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio23.py)
+
+### Exercício 24 - Aplicação financeira
+
+Suponha que em uma determinada aplicação financeira, ao fim de cada mês você recebe p% sobre o valor atualmente aplicado. Faça um programa, utilizando repetição, que recebe o valor inicial a ser aplicado, p e o número de meses que este valor ficará aplicado e determina quanto o cliente terá ao fim do último mês.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio24.py)
+
+### Exercício 25 - Caracteres em uma string
+
+Faça um programa que recebe uma string e um caractere, e determina quantas vezes este caractere aparece na string.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio25.py)
+
+### Exercício 26 - Números primos 2
+
+Faça um programa para exibir todos os números primos em um intervalo [a-b].
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio26.py)
+
