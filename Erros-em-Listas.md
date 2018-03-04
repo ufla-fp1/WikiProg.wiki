@@ -37,7 +37,7 @@ print()
 
 ### Não utilizando a função list quando necessário
 
-**Identificação do erro:** Não acontece um erro que interrompe a execução, mas sim um erro de valor, sendo que ao exibir o valor da variável aparecerá o texto "<map object at...>". Isso acontece pois a variável guarda um dado do tipo map ao invés do tipo desejado (int, float, etc), o que pode causar erros de tipo/erros de lógica no decorrer da execução.
+**Identificação do erro:** Não acontece um erro que interrompe a execução, mas sim um erro de valor, sendo que ao exibir o valor da variável aparecerá o texto "map object at...". Isso acontece pois a variável guarda um dado do tipo map ao invés do tipo desejado (int, float, etc), o que pode causar erros de tipo/erros de lógica no decorrer da execução.
 
 **Descrição do erro:** Ao recebermos valores de uma lista na mesma linha e esquecemos de utilizar a função list
 
