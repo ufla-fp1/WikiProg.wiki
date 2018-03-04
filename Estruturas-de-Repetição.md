@@ -5,10 +5,6 @@ Aqui você encontrará os exercícios resolvidos do tópico de estruturas de rep
 * [Introdução](#introdução)
 * [Lembretes de programação](#lembretes-de-programação)
 * [Exercícios](#exercícios)
-  * Exercício 1
-  * Exercício 2
-  * Exercício 3
-  * Exercício 4
 
 ## Introdução
 
@@ -22,17 +18,228 @@ A diferença entre quando usar utilizar o while e o for está em saber quantas v
 A sintaxe do comando de repetição while é a seguinte:
 
 ```python
-while """condição""":
-   """bloco de código"""
+while (expressao):
+    # bloco de instrucoes
 ```
 
 A sintaxe do comando de repetição for é a seguinte:
 
 ```python
-for cont in range ("""quantidade de repetições"""):
-   """bloco de código"""
+for nome_variavel in range(definição_intervalo):
+    # bloco de instruções
 ```
 
 ## Lembretes de programação
+### Operadores Aritméticos
+```python
++ """soma"""
+-  """subtração"""
+* """multiplicação"""
+/ """divisão"""
+// """parte inteira da divisao"""
+% """resto da divisao"""
+** """potencia"""
+```
+
+### Operadores Relacionais
+```python
+> """maior"""
+< """menor"""
+>= """maior igual"""
+<= """menor igual"""
+== """igual"""
+!= """diferente"""
+```
+
+### Operadores Lógicos
+```python
+and """e"""
+or """ou"""
+not """não"""
+```
+
+### Entrada de dados simples (um valor por linha).
+```python
+nome_variavel = int(input()) """exemplo com leitura de um inteiro"""
+```
+
+### Entrada de dados com vários valores na mesma linha e várias variáveis.
+```python
+var_1, var_2 = map(int, input().split()) """exemplo com leitura de dois inteiros"""
+```
+### Saída de dados simples.
+```python
+nome = "Fulano"
+idade = 20
+print("Meu nome eh", nome, "e eu tenho", idade, "anos")
+```
+### Saída de dados em composição (dentro de uma string).
+```python
+nome = "Joao"
+idade = 23
+altura = 1.73
+print("Meu nome é %s, tenho %d anos e %f metros de altura" %(nome,idade,altura))
+```
+### Saída de dados sem pular linha (mostrados na mesma linha).
+```python
+x = 30
+y = 20
+print("x + y =", end = " ")
+print(x + y)
+```
+
+### Sintaxe de estruturas condicionais.
+```python
+if expressãoA:
+       #bloco de instruções 1
+elif expressãoB:
+       #bloco de instruções 2
+else:
+       #bloco de instruções 3
+```
+
+### Importação de módulos.
+```python
+# importando todas as funções da biblioteca math
+from math import * 
+```
+### Funções diversas.
+```python
+Código de um caractere: ord()
+Arredondamento para cima: ceil()
+Arredondamento para baixo: floor()
+Arredondamento para mais próximo: round()
+Módulo de um número: abs()
+Raiz quadrada: sqrt()
+```
+
+### Operações básicas com strings.
+```python
+# atribuição e concatenação
+s1 = "Python"
+s2 = "é"
+s3 = "legal"
+print(s1+" "+s2+" "+s3)
+
+# acesso individual a um caractere de uma string
+s = "Ela é uma gata!"
+print( s[5] ) 
+```
+
+### Sintaxe estruturas de repetição (while)
+```python
+while (expressao):
+    # bloco de instrucoes
+```
+
+### Sintaxe estruturas de repetição (for)
+
+```python
+for nome_variavel in range(definição_intervalo):
+    # bloco de instruções
+```
 
 ## Exercícios
+
+### Exercício 1 - Caractere para sair
+
+Crie um programa que continue lendo caracteres do teclado até que a letra ‘s’ seja digitada.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio01.py)
+
+### Exercício 2 - Números pares
+
+Faça um programa que imprima no dispositivo de saída padrão todos os números pares de 0 até um número fornecido pelo usuário.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio02.py)
+
+### Exercício 3 - Sequência de palavras
+
+Faça um programa que leia uma sequência de palavras até que a palavra fim seja digitada. Informar a quantidade de palavras digitadas que possuíam mais do que cinco caracteres.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio03.py)
+
+### Exercício 4 - Rendimento de uma poupança
+
+Escreva um programa que pergunte o depósito inicial e a taxa de juros de uma poupança. Exiba os valores mês a mês para os 12 primeiros meses. Escreva o valor final encontrado na poupança ao final do período.
+
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio04.py)
+
+### Exercício 5 - Tabuada
+
+Escreva um programa que exiba a tabuada de zero a dez de todos os números no intervalo [1,10].
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio05.py)
+
+### Exercício 6 - Soma de números naturais
+
+Faça um programa que some todos os números naturais no intervalo [1,N]. N será um número fornecido pelo usuário.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio06.py)
+
+### Exercício 7 - Potência de números naturais
+
+Faça um programa que peça dois números inteiros positivos, base e expoente, calcule e mostre o primeiro número elevado ao segundo número. Não utilize nenhuma função ou operador que realize diretamente a potência.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio07.py)
+
+### Exercício 8 - Números primos
+
+Faça um programa que peça um número inteiro positivo e determine se ele é ou não um número primo. Um número primo é aquele que é divisível somente por ele mesmo e por 1.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio08.py)
+
+### Exercício 9 - Jogo da adivinhação
+
+Faça um jogo de adivinhação de números. Nesse jogo, o programador deve definir um número a ser adivinhado pelos jogadores. Caso o jogador não acerte, o programa deve dizer se o número a ser acertado é maior ou menor do que o que ele chutou e deixar ele tentar novamente.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio09.py)
+
+### Exercício 10 - Leitura de notas
+
+Elaborar um programa que faça a leitura de várias notas, até que se digite um número negativo. O programa tem que retornar a maior e a menor nota lida.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio10.py)
+
+### Exercício 11 - Múltiplos de 3
+
+Faça um programa que receba do usuário dois números inteiros a e b (sendo b > a) e exiba na tela todos os números múltiplos de 3, tal que, a < m1,m2,... < b.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio11.py)
+
+### Exercício 12 - Múltiplos de 4 e menores que 100
+
+Faça um programa que exiba na tela todos os números inteiros, positivos, múltiplos de 4 e menores que 100
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio12.py)
+
+### Exercício 13 - Maior número de divisores
+
+Faça um programa para descobrir, dentre um conjunto de números inteiros positivos, aquele que tem o maior número de divisores. O programa deve primeiro receber o tamanho do conjunto de números e, em seguida, deverá receber os números a serem verificados. O programa deverá então calcular a quantidade de divisores de cada um e exibir aquele que tenha o maior número de divisores, bem como a sua quantidade de divisores.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio13.py)
+
+### Exercício 14 - Obrigando usuário a digitar "CERTO"
+
+Faça um programa que obrigue o usuário a digitar um número real diferente de ZERO.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio14.py)
+
+### Exercício 15 - Menor
+
+Queremos encontrar o menor de uma quantidade indeterminada de valores reais. A quantidade de valores só é determinada em tempo de execução.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio15.py)
+
+### Exercício 16 - Impressão em ordem decrescente
+
+Faça um programa que exiba de trás para frente todos os números ímpares menores que 20. Utilize o comando for.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio16.py)
+
+### Exercício 17 - Cálculo de média
+
+Faça um programa que receba N números do usuário, calcule e mostre a média deles. Obs: você deve usar o comando for.
+
+[Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio17.py)
