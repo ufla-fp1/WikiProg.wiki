@@ -2,7 +2,12 @@ Aqui você encontrará os erros mais comuns no tópico de Estruturas de Repetiç
 
 ## Links rápidos
 * [Erros](#erros)
-
+  * [Declaração e uso de variáveis](#declaração-e-uso-de-variáveis)
+    * [Variável utilizada sem declarar](#variável-utilizada-sem-declarar)
+    * [Variável declarada dentro de uma condição que não aconteceu](#variável-declarada-dentro-de-uma-condição-que-não-aconteceu)
+  * [Acessando posições inválidas em uma string](#acessando-posições-inválidas-em-uma-string)
+  * [Loop infinito](#loop-infinito)
+  * [Erro na definição do intervalo](#erro-na-definição-do-intervalo)
 ## Erros
 
 ### Declaração e uso de variáveis
@@ -117,3 +122,22 @@ while mes <= 12:
 print("Ao final de um ano o saldo e: %.2f" %valorAcumulado)
 ```
 
+### Erro na definição do intervalo
+
+**Identificação do erro:** Não existe uma mensagem de erro, porém o programa não exibe o esperado
+
+**Descrição do erro:** Ocorre quando é impossível iterar na sequência desejada.
+
+**Exemplo de código que gera o erro: **
+```python
+# deseja-se imprimir todos os numeros de 1 a 10, em ordem decrescente
+for i in range(10, 0):
+    print(i)
+```
+**Como corrigir o erro:** Precisamos identificar se a definição do intervalo está correta, e se é possível iterar na sequência. No exemplo acima, é impossível iterar de 10 até 1 utilizando apenas dois argumentos na função range. É necessário dizer de quanto será o incremento/decremento (3º argumento).
+
+```python
+# deseja-se imprimir todos os numeros de 1 a 10, em ordem decrescente
+for i in range(10, 0, -1):
+    print(i)
+```
