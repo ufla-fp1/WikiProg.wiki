@@ -5,10 +5,10 @@ Aqui você encontrará os exercícios resolvidos do tópico de matrizes.
 * [Introdução](#introdução)
 * [Lembretes de programação](#lembretes-de-programação)
 * [Exercícios](#exercícios)
-  * [Exercício 1 - Matriz de inteiros](#exercício-1----matriz-de-inteiros)
-  * [Exercício 2 - Soma de Colunas](#exercício-2----soma-de-colunas)
-  * [Exercício 3 - Trocas dentro de uma Matriz](#exercício-3----trocas-dentro-de-uma-matriz)
-  * [Exercício 4 - Somando Matrizes](#exercício-4----somando-matrizes)
+  * [Exercício 1 - Matriz de inteiros](#exercício-1---matriz-de-inteiros)
+  * [Exercício 2 - Soma de Colunas](#exercício-2---soma-de-colunas)
+  * [Exercício 3 - Trocas dentro de uma Matriz](#exercício-3---trocas-dentro-de-uma-matriz)
+  * [Exercício 4 - Somando Matrizes](#exercício-4---somando-matrizes)
 
 ## Introdução
 
