@@ -5,6 +5,32 @@ Aqui você encontrará os exercícios resolvidos do tópico de estruturas de rep
 * [Introdução](#introdução)
 * [Lembretes de programação](#lembretes-de-programação)
 * [Exercícios](#exercícios)
+  * [Exercício 1 - Caractere para sair](#exercício-1---caractere-para-sair)
+  * [Exercício 2 - Números pares](#exercício-2---números-pares)
+  * [Exercício 3 - Sequência de palavras](#exercício-3---sequência-de-palavras)
+  * [Exercício 4 - Rendimento de uma poupança](#exercício-4---rendimento-de-uma-poupança)
+  * [Exercício 5 - Tabuada](#exercício-5---tabuada)
+  * [Exercício 6 - Soma de números naturais](#exercício-6---soma-de-números-naturais)
+  * [Exercício 7 - Potência de números naturais](#exercício-7---potência-de-números-naturais)
+  * [Exercício 8 - Números primos](#exercício-8---números-primos)
+  * [Exercício 9 - Jogo da adivinhação](#exercício-9---jogo-da-adivinhação)
+  * [Exercício 10 - Leitura de notas](#exercício-10---leitura-de-notas)
+  * [Exercício 11 - Múltiplos de 3](#exercício-11---múltiplos-de-3)
+  * [Exercício 12 - Múltiplos de 4 e menores que 100](#exercício-12---múltiplos-de-4-e-menores-que-100)
+  * [Exercício 13 - Maior número de divisores](#exercício-13---maior-número-de-divisores)
+  * [Exercício 14 - Obrigando usuário a digitar "CERTO"](#exercício-14---obrigando-usuário-a-digitar-certo)
+  * [Exercício 15 - Menor](#exercício-15---menor)
+  * [Exercício 16 - Impressão em ordem decrescente](#exercício-16---impressão-em-ordem-decrescente)
+  * [Exercício 17 - Cálculo de média](#exercício-17---cálculo-de-média)
+  * [Exercício 18 - Soma de números naturais 2](#exercício-18---soma-de-números-naturais-2)
+  * [Exercício 19 - Fatorial](#exercício-19---fatorial)
+  * [Exercício 20 - Cálculo de E](#exercício-20---cálculo-de-e)
+  * [Exercício 21 - Soma de números naturais 3](#exercício-21---soma-de-números-naturais-3)
+  * [Exercício 22 - Tabela de funções](#exercício-22---tabela-de-funções)
+  * [Exercício 23 - Jogo da adivinhação 2](#exercício-23---jogo-da-adivinhação-2)
+  * [Exercício 24 - Aplicação financeira](#exercício-24---aplicação-financeira)
+  * [Exercício 25 - Caracteres em uma string](#exercício-25---caracteres-em-uma-string)
+  * [Exercício 26 - Números primos 2](#exercício-26---números-primos-2)
 
 ## Introdução
 
@@ -259,7 +285,9 @@ Faça um programa que recebe o valor de um número inteiro e calcule o fatorial 
 ### Exercício 20 - Cálculo de E
 
 Escreva um programa que leia um número inteiro positivo N e que calcule o valor de E.
-
+```
+E = 1 + (1/1!) + (1/2!) + (1/3!) + ... + (1/n!)
+```
 [Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/estruturas-de-repeticao/exercicio20.py)
 
 ### Exercício 21 - Soma de números naturais 3
