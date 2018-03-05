@@ -210,7 +210,7 @@ c) Faça o subprograma principal que receba a string e chame a função anterior
 
 [Resolução](https://github.com/ufla-fp1/WikiProg/blob/master/modularizacao/exercicio07.py)
 
-### Exercício 8 - Equação de segundo grau
+### Exercício 8 - Equação do 2º Grau
 
 Crie um programa que calcula as raízes de uma equação do 2º Grau, com as seguintes características:
 
