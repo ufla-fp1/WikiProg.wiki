@@ -25,7 +25,7 @@ for i in range(5):
 print(matriz)
 ```
 
-**Como corrigir o erro:** O erro vai estar na sua declaração da matriz. No exemplo acima, foi utilizada uma declaração não usual e "errada" (matriz = [[0] * 5] * 5) para exibir o que acontece na hora da execução. Na dúvida, utilize a maneira ensinada durante as aulas.
+**Como corrigir o erro:** O erro vai estar na sua declaração da matriz. No exemplo acima, foi utilizada uma declaração não usual e "errada" (matriz = [[0] * 5] * 5) para exibir o que acontece na hora da execução. O jeito mais fácil de evitar o erro é utilizar a maneira ensinada durante as aulas.
 ```python
 # para utilizar números aleatórios
 from random import randint
